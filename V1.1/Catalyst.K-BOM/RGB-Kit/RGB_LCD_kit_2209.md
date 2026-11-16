@@ -18,6 +18,8 @@ This kit is compatible with certain Creality K1 series models, provided that the
   <img src="./Image/pin.png" width="400" height="440">
 </p>
 
+Important: Screens that do not meet these two conditions are not supported.
+
 The following are the LCDs that have been found to be unsupported.
 <p align="left">
   <img src="./Image/Incompatible1.jpg" width="420" height="500">

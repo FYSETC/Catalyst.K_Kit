@@ -106,6 +106,9 @@ For detailed wiring instructions, please refer to the GitHub repository:
 - Add an M106 S255 command to the G-code at each layer change; this will turn on the hotend cooling fan, which can help reduce the risk of nozzle clogs.
 - Increase the print bed temperature to reduce warping.
 
+# Installation
+- Before installing the kit, move the heated bed to the zero position; otherwise, it will be difficult to install the leveling circuit board.
+
 # Reference
 [Catalyst.K-Mainboard](https://wiki.fysetc.com/docs/JRDhzc53?preview=1)
 

@@ -22,7 +22,6 @@ Catalyst.K Leveling is a high-precision leveling control solution designed speci
 
 - Industrial-Grade Control: Powered by a stable STM32 core, ensuring rapid response for leveling operations.
 
-
 ## Firmware Configuration
 Catalyst.K LevelingMCU uses the bootloader-free mode by default, and the configuration is as follows:
  ![alt text](./Image/level_config1.png)
