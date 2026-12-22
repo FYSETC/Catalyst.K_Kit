@@ -26,9 +26,9 @@ Catalyst.K Leveling is a high-precision leveling control solution designed speci
 
 # Firmware Configuration
 Catalyst.K LevelingMCU uses the bootloader-free mode by default, and the configuration is as follows:
-![](https://resource-wangsu.helplook.net/docker_production/r1hy6v/article/KFaP3NVk/6b2a89d6c72df.png)
+![alt text](./Image/level_config1.png)
 
-![](https://resource-wangsu.helplook.net/docker_production/r1hy6v/article/KFaP3NVk/6b2a89e24993f.png)
+![alt text](./Image/level_config2.png)
 
 ## Firmware Upload
 Use the following commands to compile and upload the firmware.
