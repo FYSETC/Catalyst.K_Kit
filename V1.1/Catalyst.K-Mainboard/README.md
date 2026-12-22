@@ -22,7 +22,7 @@ This high‑performance 3D printer mainboard is built around an STM32H723 32‑b
 - Can be used in other motion‑control equipment requiring up to five stepper axes, 24 V / 48 V mixed supplies, and rich communication interfaces, such as small CNC machines, automation rigs, and laboratory devices.
 
 
-# Firmware compilation and upload
+# Firmware Configuration and Upload
 ## Firmware Configuration
 ### General Klipper
 #### Serial and USB(Recommend)
