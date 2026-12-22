@@ -79,6 +79,6 @@ When in DFU mode, or after flashing firmware for USB/Serial mode, the green led 
 All peripherals are installed in the same positions as on the original motherboard. With the exception of the shared serial and CAN interfaces, the pinout definitions for all other terminals are identical to those of the original motherboard.
 
 # Reference
-[Catalyst.K-Mainboard](https://wiki.fysetc.com/docs/JRDhzc53?preview=1)
+[Catalyst.K-Mainboard](https://wiki.fysetc.com/docs/Catalyst-KMainboardV1-1)
 
 # Product Link
