@@ -62,25 +62,25 @@ See [Wiki](https://wiki.fysetc.com/docs/CATALYST-K) for specific wiring.
 
 [Catalyst.K ToolHead](https://wiki.fysetc.com/docs/Catalyst-K-ToolHead)
 
-## Thanks
+# Acknowledgements
 
 V1 Testers:
-Zeva
-Matty3D
-ClutchKick512
-QuantumSeoul
-Hypermist
-Chef
-Fernie
-James
-Topes
+Zeva,
+Matty3D,
+ClutchKick512,
+QuantumSeoul,
+Hypermist,
+Chef,
+Fernie,
+James,
+Topes,
 tbkMAKER
 
 V1.1 Testers:
-Richard
-Rushmere3D
-Chef
-mysteriousrsa
-riccorbypro
-h8isgr8
+Richard,
+Rushmere3D,
+Chef,
+mysteriousrsa,
+riccorbypro,
+h8isgr8,
 odysseusrex
