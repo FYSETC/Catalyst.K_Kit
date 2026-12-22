@@ -1,5 +1,5 @@
 # Catalyst.K_Kit
-different kits are provided, depending on the LCD. It is very important to confirm the type of LCD on your machine before making a purchase.
+Different kits are provided, depending on the LCD. It is very important to confirm the type of LCD on your machine before making a purchase.
 ## Bill of Materials
 ### RGB LCD kit (tmc2209)
 | Index | Sort                | Component    | Qty   |
@@ -8,9 +8,6 @@ different kits are provided, depending on the LCD. It is very important to confi
 | 2     | Catalyst.K-rLCD     |Catalyst.K-RGB Display Adapter Board x1<br>HDMI (standard) adapter board x1<br>HDMI (Micro) adapter board x1<br>USB 2.0 to Type-C Data Cable x1<br>0.5mm pitch 20-pin ribbon cable x1             | 1 SET |
 | 3     | Catalyst.K-Tool     |Catalyst.K-Tool Board x1<br>USB 2.0 to 2mm-pitch 4-pin terminal data cable x1<br>2.mm Jumper Cap X5<br>2mm-high PCB standoff spacers (copper) x3<br>5mm-high PCB standoff spacers (copper) x3              | 1 SET |
 | 4     | Catalyst.K-Level    |Catalyst.K Leveling Adapter Plate x1              | 1 SET |
-
-To verify whether your factory-installed screen is an RGB LCD and compatible with this kit, please refer to the detailed guide here:
-https://github.com/FYSETC/Catalyst.K_Kit/blob/main/V1.1/Catalyst.K-BOM/RGB-Kit/RGB_LCD_kit_2209.md
 
 
 ### RGB LCD kit (tmc5160)
@@ -21,6 +18,9 @@ https://github.com/FYSETC/Catalyst.K_Kit/blob/main/V1.1/Catalyst.K-BOM/RGB-Kit/R
 | 3     | Catalyst.K-Tool     |Catalyst.K-Tool Board x1<br>USB 2.0 to 2mm-pitch 4-pin terminal data cable x1<br>2mm Jumper Cap X5<br>2mm-high PCB standoff spacers (copper) x3<br>5mm-high PCB standoff spacers (copper) x3              | 1 SET |
 | 4     | Catalyst.K-Level    |Catalyst.K Leveling Adapter Plate x1              | 1 SET |
 
+To verify whether your factory-installed screen is an RGB LCD and compatible with this kit, please refer to the detailed guide here:
+https://github.com/FYSETC/Catalyst.K_Kit/blob/main/V1.1/Catalyst.K-BOM/RGB-Kit/RGB_LCD_kit_2209.md
+
 ### MIPI LCD kit (tmc2209)
 | Index | Sort                | Component    | Qty   |
 | ----- | ------------------- | ------------ | ----- |
@@ -29,7 +29,6 @@ https://github.com/FYSETC/Catalyst.K_Kit/blob/main/V1.1/Catalyst.K-BOM/RGB-Kit/R
 | 3     | Catalyst.K-Tool     |Catalyst.K-Tool Board x1<br>USB 2.0 to 2mm-pitch 4-pin terminal data cable x1，2.mm Jumper Cap X5<br>2mm-high PCB standoff spacers (copper) x3, 5mm-high PCB standoff spacers (copper) x3              | 1 SET |
 | 4     | Catalyst.K-Level    |Catalyst.K Leveling Adapter Plate              | 1 SET |
 
-To verify whether your factory-installed screen is an MIPI LCD and compatible with this kit, please refer to the detailed guide here: https://github.com/FYSETC/Catalyst.K_Kit/blob/main/V1.1/Catalyst.K-BOM/MIPI-Kit/MIPI_LCD_kit_2209.md
 
 ### MIPI LCD kit (tmc5160)
 | Index | Sort                | Component    | Qty   |
@@ -39,9 +38,11 @@ To verify whether your factory-installed screen is an MIPI LCD and compatible wi
 | 3     | Catalyst.K-Tool     |Catalyst.K-Tool Board x1<br>USB 2.0 to 2mm-pitch 4-pin terminal data cable x1<br>2.mm Jumper Cap X5<br>2mm-high PCB standoff spacers (copper) x3<br>5mm-high PCB standoff spacers (copper) x3              | 1 SET |
 | 4     | Catalyst.K-Level    |Catalyst.K Leveling Adapter Plate              | 1 SET |
 
+To verify whether your factory-installed screen is an MIPI LCD and compatible with this kit, please refer to the detailed guide here: https://github.com/FYSETC/Catalyst.K_Kit/blob/main/V1.1/Catalyst.K-BOM/MIPI-Kit/MIPI_LCD_kit_2209.md
+
 ## Important Note
 - The kit contents do not include the tool board connection cable, the Cartographer (probe), and the touchscreen.
-- for tool board connection cable and touchscreen, you must use the original accessories provided with the device.
+- For the toolboard connection cable and touchscreen, you must use the original accessories provided with the printer.
 - Individual components from this kit cannot be used as direct replacements for official parts; the entire set must be replaced.
 
 ## Introduction
@@ -110,9 +111,9 @@ For detailed wiring instructions, please refer to the GitHub repository:
 - Before installing the kit, move the heated bed to the zero position; otherwise, it will be difficult to install the leveling circuit board.
 
 # Reference
-[Catalyst.K-Mainboard](https://wiki.fysetc.com/docs/JRDhzc53?preview=1)
+[Catalyst.K-Mainboard](https://wiki.fysetc.com/docs/Catalyst-KMainboardV1-1)
 
-[Catalyst.K-Tool](https://wiki.fysetc.com/docs/kpMZz8lV?preview=1)
+[Catalyst.K-Tool](https://wiki.fysetc.com/docs/Catalyst-KToolV1-1)
 
 # Product Link
 
