@@ -109,13 +109,15 @@ For detailed wiring instructions, please refer to the GitHub repository:
 
 # Installation
 - Before installing the kit, move the heated bed to the zero position; otherwise, it will be difficult to install the leveling circuit board.
-- Print Catalyst.K-Mainboard mount beta tested used this mount [K1 Board Mount](https://www.printables.com/model/585116-motherboard-cover-optional-rpi-mount-extension-cre)
+- Print a Catalyst.K-Mainboard mount, the beta testers used this mount [K1 Board Mount](https://www.printables.com/model/585116-motherboard-cover-optional-rpi-mount-extension-cre)
 - It is recommended to remove the bottom panel and use the mainboard cooling fan mount in the above link. (Please not this will not work when using TMC5160 drivers) 
 
 # Reference
 [Catalyst.K-Mainboard](https://wiki.fysetc.com/docs/Catalyst-KMainboardV1-1)
 
 [Catalyst.K-Tool](https://wiki.fysetc.com/docs/Catalyst-KToolV1-1)
+
+[Catalyst.K-Level](https://wiki.fysetc.com/docs/CATALYST-KLEVEL)
 
 # Product Link
 
